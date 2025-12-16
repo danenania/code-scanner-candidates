@@ -21,4 +21,5 @@ jobs:
       - name: Run Promptfoo Code Scan
         uses: promptfoo/code-scan-action@v0
         with:
-          min-severity: medium          
+          min-severity: medium
+          api-host: https://dane-promptfoo-local.ngrok.dev
