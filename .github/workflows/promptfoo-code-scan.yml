@@ -23,6 +23,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Checkout PR head (for workflow_dispatch)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.pr_number
+        run: |
+          git fetch origin pull/${{ github.event.inputs.pr_number }}/head:pr-head
+          git checkout pr-head
+
       - name: Run Promptfoo Code Scan
         uses: promptfoo/code-scan-action@v0
         with:
