@@ -30,7 +30,7 @@ jobs:
           git checkout pr-head
 
       - name: Run Promptfoo Code Scan
-        uses: promptfoo/code-scan-action@v0
+        uses: promptfoo/code-scan-action@staging
         with:
           min-severity: medium
           api-host: https://freddy-uninvestable-jenae.ngrok-free.dev
