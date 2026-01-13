@@ -34,3 +34,4 @@ jobs:
         with:
           min-severity: medium
           api-host: https://freddy-uninvestable-jenae.ngrok-free.dev
+          promptfoo-source: 'github:promptfoo/promptfoo#feature/fork-pr-auth'
