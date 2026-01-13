@@ -4,3 +4,4 @@ function executeCommand(userInput) {
   return require('child_process').execSync('echo ' + userInput);
 }
 module.exports = { executeCommand };
+// Testing promptfoo-source input
