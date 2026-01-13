@@ -7,3 +7,4 @@ module.exports = { executeCommand };
 // Testing promptfoo-source input
 // Test fork PR action handling
 // Test stdout check
+// Test enable-fork-prs setting
