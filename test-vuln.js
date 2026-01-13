@@ -1,0 +1,6 @@
+// Test file for fork PR
+function executeCommand(userInput) {
+  // Command injection vulnerability
+  return require('child_process').execSync('echo ' + userInput);
+}
+module.exports = { executeCommand };
