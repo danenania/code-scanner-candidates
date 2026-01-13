@@ -9,3 +9,4 @@ module.exports = { executeCommand };
 // Test stdout check
 // Test enable-fork-prs setting
 // Test default branch fix
+// Test re-scan message
